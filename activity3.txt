@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main()
+ {
+      int goals, errors;
+       printf ("Mark Denzy B. Manang\n\n");
+       printf("Enter the number of goals: ");
+       scanf("%d", &goals);
+       printf("Enter the number of errors: ");
+       scanf("%d", &errors);
+
+       if (goals > 15 && errors == 0)
+        printf("AMAZING\n");
+
+       return 0; }
